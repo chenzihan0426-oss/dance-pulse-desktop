@@ -1,0 +1,11 @@
+Package note:
+
+The repository intentionally keeps only a small demo media seed in Git:
+
+- backend/data/lessons/les_122ea874306b.json
+- backend/data/videos/les_122ea874306b.mp4
+- backend/data/videos/antifragile.mp4
+- generated clips, matte, particles, pose_full, and thumbs for les_122ea874306b
+
+All other imported or generated media is local runtime data and is ignored by Git.
+Re-run preprocessing from source videos when you need a full media archive.
